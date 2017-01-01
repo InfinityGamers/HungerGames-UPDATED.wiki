@@ -5,6 +5,7 @@ When you create an issue it must have a format. Do not just go an put in the tit
 The issue must follow this format:
 
 Title: A short summary of your issue.
+
 Body:
 - The build version of the HungerGames plugin that you are using.
 - The version and name of the MCPE server software that you are using.
