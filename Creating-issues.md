@@ -1,7 +1,5 @@
 Welcome to the HungerGames-UPDATED wiki!
 
-When you create an issue it must have a format. Do not just go an put in the title something like "don't work" and create the issue. We will not understand you and we will close that issue.
-
 The issue must follow this format:
 
 Title: A short summary of your issue.
